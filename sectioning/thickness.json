@@ -1,25 +1,25 @@
 {
-  "accepted_cut_gap_count": 12093,
-  "cut_count": 21071,
+  "accepted_cut_gap_count": 12094,
+  "cut_count": 21074,
   "ns_command_relationship": {
     "command_measurement": "request/enqueued estimate = signed raw UC7 step command x scale divisor; not hardware completion",
     "counts": {
-      "all_cuts": 21071,
+      "all_cuts": 21074,
       "displayed_point_cuts": 0,
-      "eligible_cuts": 10487,
+      "eligible_cuts": 10490,
       "excluded_cuts": 10584,
-      "explicit_command_cuts": 2895,
+      "explicit_command_cuts": 2898,
       "incomplete_attribution_cuts": 1196,
       "legacy_attribution_cuts": 9362,
       "missing_interval_cuts": 0,
       "missing_thickness_cuts": 0,
       "net_zero_command_cuts": 5,
       "no_command_cuts": 7592,
-      "nonzero_command_cuts": 2890,
+      "nonzero_command_cuts": 2893,
       "other_quantified_command_cuts": 0,
       "run_count": 553,
-      "unique_command_level_count": 165,
-      "unique_interval_level_count": 10486,
+      "unique_command_level_count": 166,
+      "unique_interval_level_count": 10489,
       "unique_thickness_level_count": 14,
       "unknown_outcome_cuts": 0,
       "unquantified_command_cuts": 26
@@ -151,10 +151,11 @@
         "thickness_nm": 50
       },
       {
-        "all_cuts": 2807,
-        "eligible_cuts": 1317,
+        "all_cuts": 2810,
+        "eligible_cuts": 1320,
         "estimated_command_levels_nm": [
           -36600,
+          -33300,
           -5000,
           -4800,
           -4400,
@@ -195,10 +196,10 @@
           58300,
           61000
         ],
-        "explicit_command_cuts": 561,
+        "explicit_command_cuts": 564,
         "net_zero_command_cuts": 0,
         "no_command_cuts": 756,
-        "nonzero_command_cuts": 561,
+        "nonzero_command_cuts": 564,
         "thickness_nm": 60
       },
       {
@@ -582,6 +583,7 @@
         -44200,
         -36600,
         -34100,
+        -33300,
         -30000,
         -28000,
         -26500,
@@ -759,16 +761,16 @@
       ]
     },
     "observed_delta_diagnostic": {
-      "available_cuts": 19352,
+      "available_cuts": 19355,
       "max_raw": 178890.0,
       "measurement": "observed UC7 coordinate delta; diagnostic only; not a command",
       "median_raw": 0.0,
       "min_raw": -18924.0,
-      "nonzero_cuts": 3176,
+      "nonzero_cuts": 3179,
       "nonzero_unknown_attribution_cuts": 334,
       "nonzero_without_explicit_command_cuts": 28,
       "outlier_assessment_available": true,
-      "outlier_count": 548,
+      "outlier_count": 551,
       "outlier_rule": "absolute nonzero delta above Q3 + 1.5 IQR; never excluded",
       "outlier_threshold_abs_raw": 91.0,
       "outliers": [
@@ -3511,6 +3513,21 @@
           "cut_id": 440,
           "observed_delta_raw_nm": -140.0,
           "run_id": "run_20261202_060300_e35a0617"
+        },
+        {
+          "cut_id": 543,
+          "observed_delta_raw_nm": 416.0,
+          "run_id": "run_20261202_060300_e35a0617"
+        },
+        {
+          "cut_id": 544,
+          "observed_delta_raw_nm": 416.0,
+          "run_id": "run_20261202_060300_e35a0617"
+        },
+        {
+          "cut_id": 545,
+          "observed_delta_raw_nm": 416.0,
+          "run_id": "run_20261202_060300_e35a0617"
         }
       ],
       "units": "raw UC7 coordinate units"
@@ -3706,23 +3723,23 @@
     },
     {
       "accepted": 1604,
-      "accepted_cut_gap_count": 1379,
-      "accepted_rate_pct": 57.142857142857146,
+      "accepted_cut_gap_count": 1380,
+      "accepted_rate_pct": 57.08185053380783,
       "complete": 1563,
-      "complete_rate_pct": 55.68222301389384,
-      "cuts": 2807,
-      "median_accepted_cut_gap_sec": 17.548033171,
+      "complete_rate_pct": 55.62277580071174,
+      "cuts": 2810,
+      "median_accepted_cut_gap_sec": 17.547697657500002,
       "median_attach_time_sec": 0.0,
-      "median_cut_gap_sec": 31.3517378765,
+      "median_cut_gap_sec": 31.350128617,
       "median_detector_confidence": 0.0,
       "median_ns_accepted_delta_nm": 0.0,
       "median_separation_time_sec": 3.022977,
-      "missed": 1203,
-      "missed_no_section": 1203,
-      "missed_rate_pct": 42.857142857142854,
+      "missed": 1206,
+      "missed_no_section": 1206,
+      "missed_rate_pct": 42.91814946619217,
       "outcome_counts": {
         "manual_override": 3,
-        "missed_no_section": 1183,
+        "missed_no_section": 1186,
         "partial_section": 41,
         "preempted": 7,
         "success": 1562,
@@ -3730,10 +3747,10 @@
         "timeout": 10
       },
       "partial": 41,
-      "partial_rate_pct": 1.460634128963306,
+      "partial_rate_pct": 1.4590747330960854,
       "partial_section": 41,
       "separated": 1604,
-      "separated_rate_pct": 57.142857142857146,
+      "separated_rate_pct": 57.08185053380783,
       "thickness_nm": 60
     },
     {
