@@ -14239,8 +14239,8 @@
           "key": "sectioning",
           "label": "Sectioning",
           "stat": {
-            "cycles_with": 35,
-            "mean_ms": 23361.8,
+            "cycles_with": 37,
+            "mean_ms": 22316.0,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14252,37 +14252,37 @@
           "key": "pickup",
           "label": "Pickup",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 17604.5,
-            "median_ms": 5921.0,
+            "cycles_with": 184,
+            "mean_ms": 17131.8,
+            "median_ms": 5931.0,
             "p10_ms": 5660.0,
             "p25_ms": 5744.0,
             "p75_ms": 8239.0,
-            "p90_ms": 16803.0
+            "p90_ms": 16070.0
           }
         },
         {
           "key": "dropoff",
           "label": "Dropoff",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 25497.5,
-            "median_ms": 23426.0,
-            "p10_ms": 22287.0,
-            "p25_ms": 22903.0,
-            "p75_ms": 25273.0,
-            "p90_ms": 25475.0
+            "cycles_with": 184,
+            "mean_ms": 25377.0,
+            "median_ms": 23347.0,
+            "p10_ms": 22286.0,
+            "p25_ms": 22879.0,
+            "p75_ms": 25269.0,
+            "p90_ms": 25473.0
           }
         }
       ],
-      "completed": 175,
+      "completed": 184,
       "date": "2026-12-02",
       "dropoff_steps": [
         {
           "key": "pre_drop_z",
           "label": "Move To Pre-drop Z",
           "stat": {
-            "cycles_with": 175,
+            "cycles_with": 184,
             "mean_ms": 1289.6,
             "median_ms": 1288.0,
             "p10_ms": 1282.0,
@@ -14295,11 +14295,11 @@
           "key": "drop_z",
           "label": "Move To Drop Z",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 783.6,
+            "cycles_with": 184,
+            "mean_ms": 783.4,
             "median_ms": 808.0,
             "p10_ms": 635.0,
-            "p25_ms": 693.0,
+            "p25_ms": 697.0,
             "p75_ms": 877.0,
             "p90_ms": 883.0
           }
@@ -14308,8 +14308,8 @@
           "key": "fine_z_adjust",
           "label": "Fine Z Adjust",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 289.0,
+            "cycles_with": 184,
+            "mean_ms": 288.9,
             "median_ms": 310.0,
             "p10_ms": 164.0,
             "p25_ms": 244.0,
@@ -14321,7 +14321,7 @@
           "key": "hold_on_substrate_contact",
           "label": "Hold on Substrate Contact",
           "stat": {
-            "cycles_with": 175,
+            "cycles_with": 184,
             "mean_ms": 12.0,
             "median_ms": 12.0,
             "p10_ms": 11.0,
@@ -14334,11 +14334,11 @@
           "key": "fine_lift",
           "label": "Fine Lift",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 6511.4,
+            "cycles_with": 184,
+            "mean_ms": 6510.2,
             "median_ms": 6362.0,
-            "p10_ms": 6349.0,
-            "p25_ms": 6354.0,
+            "p10_ms": 6350.0,
+            "p25_ms": 6355.0,
             "p75_ms": 6447.0,
             "p90_ms": 7047.0
           }
@@ -14347,7 +14347,7 @@
           "key": "hold",
           "label": "Hold",
           "stat": {
-            "cycles_with": 175,
+            "cycles_with": 184,
             "mean_ms": 501.8,
             "median_ms": 502.0,
             "p10_ms": 501.0,
@@ -14360,13 +14360,13 @@
           "key": "blower_on",
           "label": "Dropoff Blower ON",
           "stat": {
-            "cycles_with": 175,
+            "cycles_with": 184,
             "mean_ms": 2.4,
             "median_ms": 2.0,
-            "p10_ms": 1.0,
+            "p10_ms": 2.0,
             "p25_ms": 2.0,
             "p75_ms": 3.0,
-            "p90_ms": 3.0
+            "p90_ms": 4.0
           }
         },
         {
@@ -14386,11 +14386,11 @@
           "key": "coarse_lift",
           "label": "Coarse Lift",
           "stat": {
-            "cycles_with": 175,
+            "cycles_with": 184,
             "mean_ms": 2460.9,
             "median_ms": 2461.0,
             "p10_ms": 2452.0,
-            "p25_ms": 2457.0,
+            "p25_ms": 2456.0,
             "p75_ms": 2466.0,
             "p90_ms": 2469.0
           }
@@ -14412,8 +14412,8 @@
           "key": "retract_to_safety_plane",
           "label": "Retract To Safety Plane",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 1147.8,
+            "cycles_with": 184,
+            "mean_ms": 1148.0,
             "median_ms": 1148.0,
             "p10_ms": 1139.0,
             "p25_ms": 1142.0,
@@ -14425,9 +14425,9 @@
           "key": "between_steps",
           "label": "Between steps",
           "stat": {
-            "cycles_with": 170,
-            "mean_ms": 16.3,
-            "median_ms": 15.0,
+            "cycles_with": 179,
+            "mean_ms": 16.5,
+            "median_ms": 16.0,
             "p10_ms": 6.0,
             "p25_ms": 10.0,
             "p75_ms": 22.0,
@@ -14441,7 +14441,7 @@
           "label": "Sectioning",
           "stat": {
             "cycles_with": 7,
-            "mean_ms": 13706.3,
+            "mean_ms": 13035.9,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14453,25 +14453,25 @@
           "key": "pickup",
           "label": "Pickup",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 9130.3,
+            "cycles_with": 184,
+            "mean_ms": 9019.0,
             "median_ms": 5772.0,
             "p10_ms": 5566.0,
-            "p25_ms": 5673.0,
-            "p75_ms": 7934.0,
-            "p90_ms": 14414.0
+            "p25_ms": 5670.0,
+            "p75_ms": 7911.0,
+            "p90_ms": 13912.0
           }
         },
         {
           "key": "dropoff",
           "label": "Dropoff",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 17375.1,
+            "cycles_with": 184,
+            "mean_ms": 17381.6,
             "median_ms": 16594.0,
-            "p10_ms": 16299.0,
+            "p10_ms": 16289.0,
             "p25_ms": 16423.0,
-            "p75_ms": 19247.0,
+            "p75_ms": 19304.0,
             "p90_ms": 19576.0
           }
         },
@@ -14479,39 +14479,55 @@
           "key": "transit",
           "label": "Transit",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 6942.2,
-            "median_ms": 8381.0,
+            "cycles_with": 184,
+            "mean_ms": 6898.9,
+            "median_ms": 6431.0,
             "p10_ms": 2465.0,
-            "p25_ms": 6247.0,
+            "p25_ms": 6204.0,
             "p75_ms": 8608.0,
-            "p90_ms": 8721.0
+            "p90_ms": 8719.0
           }
         },
         {
           "key": "in_between",
           "label": "In-between times",
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 19309.9,
+            "cycles_with": 184,
+            "mean_ms": 18489.4,
             "median_ms": 333.0,
             "p10_ms": 276.0,
             "p25_ms": 300.0,
-            "p75_ms": 379.0,
+            "p75_ms": 380.0,
             "p90_ms": 9333.0
           }
         }
       ],
       "items": [
         {
+          "bucket": "dropoff",
+          "group": "dropoff",
+          "key": "dropoff_steps",
+          "label": "Dropoff steps",
+          "share": 0.20075,
+          "stat": {
+            "cycles_with": 184,
+            "mean_ms": 13013.6,
+            "median_ms": 13018.0,
+            "p10_ms": 12781.0,
+            "p25_ms": 12857.0,
+            "p75_ms": 13048.0,
+            "p90_ms": 13267.0
+          }
+        },
+        {
           "bucket": "sectioning",
           "group": "sectioning",
           "key": "sectioning_cut",
           "label": "Sectioning (UC7 cut)",
-          "share": 0.20307,
+          "share": 0.19802,
           "stat": {
             "cycles_with": 7,
-            "mean_ms": 13497.0,
+            "mean_ms": 12836.8,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14520,35 +14536,19 @@
           }
         },
         {
-          "bucket": "dropoff",
-          "group": "dropoff",
-          "key": "dropoff_steps",
-          "label": "Dropoff steps",
-          "share": 0.19582,
-          "stat": {
-            "cycles_with": 175,
-            "mean_ms": 13014.7,
-            "median_ms": 13018.0,
-            "p10_ms": 12781.0,
-            "p25_ms": 12869.0,
-            "p75_ms": 13049.0,
-            "p90_ms": 13267.0
-          }
-        },
-        {
           "bucket": "pickup",
           "group": "pickup",
           "key": "section_search",
           "label": "Section Search",
-          "share": 0.07271,
+          "share": 0.07297,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 4832.5,
-            "median_ms": 1608.0,
-            "p10_ms": 1505.0,
-            "p25_ms": 1552.0,
+            "cycles_with": 184,
+            "mean_ms": 4730.2,
+            "median_ms": 1609.0,
+            "p10_ms": 1506.0,
+            "p25_ms": 1554.0,
             "p75_ms": 3535.0,
-            "p90_ms": 9481.0
+            "p90_ms": 9461.0
           }
         },
         {
@@ -14556,14 +14556,14 @@
           "group": "dropoff",
           "key": "post_dropoff",
           "label": "Post-dropoff moves and tap",
-          "share": 0.06525,
+          "share": 0.06702,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 4336.5,
-            "median_ms": 3535.0,
-            "p10_ms": 3372.0,
-            "p25_ms": 3460.0,
-            "p75_ms": 6349.0,
+            "cycles_with": 184,
+            "mean_ms": 4344.3,
+            "median_ms": 3538.0,
+            "p10_ms": 3375.0,
+            "p25_ms": 3459.0,
+            "p75_ms": 6369.0,
             "p90_ms": 6553.0
           }
         },
@@ -14572,14 +14572,14 @@
           "group": "transit",
           "key": "to_dropoff_window",
           "label": "To the dropoff window",
-          "share": 0.04754,
+          "share": 0.04821,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 3159.6,
-            "median_ms": 2494.0,
-            "p10_ms": 2445.0,
+            "cycles_with": 184,
+            "mean_ms": 3125.4,
+            "median_ms": 2489.0,
+            "p10_ms": 2444.0,
             "p25_ms": 2456.0,
-            "p75_ms": 4085.0,
+            "p75_ms": 4080.0,
             "p90_ms": 4106.0
           }
         },
@@ -14588,15 +14588,15 @@
           "group": "transit",
           "key": "back_from_window",
           "label": "Back from the window",
-          "share": 0.04461,
+          "share": 0.04543,
           "stat": {
-            "cycles_with": 126,
-            "mean_ms": 2965.0,
-            "median_ms": 3849.0,
+            "cycles_with": 132,
+            "mean_ms": 2944.8,
+            "median_ms": 3848.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
-            "p75_ms": 4376.0,
-            "p90_ms": 4458.0
+            "p75_ms": 4375.0,
+            "p90_ms": 4454.0
           }
         },
         {
@@ -14604,13 +14604,13 @@
           "group": "pickup",
           "key": "pickup_drag_lift",
           "label": "Pickup: boat drag and lift",
-          "share": 0.04057,
+          "share": 0.04157,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 2696.5,
-            "median_ms": 2713.0,
-            "p10_ms": 2531.0,
-            "p25_ms": 2639.0,
+            "cycles_with": 184,
+            "mean_ms": 2694.6,
+            "median_ms": 2712.0,
+            "p10_ms": 2530.0,
+            "p25_ms": 2636.0,
             "p75_ms": 2780.0,
             "p90_ms": 2821.0
           }
@@ -14620,14 +14620,14 @@
           "group": "pickup",
           "key": "pickup_descent",
           "label": "Pickup: live descent",
-          "share": 0.02109,
+          "share": 0.02161,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 1401.6,
+            "cycles_with": 184,
+            "mean_ms": 1400.8,
             "median_ms": 1357.0,
             "p10_ms": 1333.0,
             "p25_ms": 1344.0,
-            "p75_ms": 1383.0,
+            "p75_ms": 1381.0,
             "p90_ms": 1615.0
           }
         },
@@ -14636,14 +14636,14 @@
           "group": "transit",
           "key": "back_to_boat",
           "label": "Back to the boat",
-          "share": 0.01127,
+          "share": 0.01178,
           "stat": {
-            "cycles_with": 54,
-            "mean_ms": 749.0,
+            "cycles_with": 58,
+            "mean_ms": 763.4,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
-            "p75_ms": 2318.0,
+            "p75_ms": 2320.0,
             "p90_ms": 2349.0
           }
         },
@@ -14652,10 +14652,10 @@
           "group": "sectioning",
           "key": "section_separation",
           "label": "Section-Knife Separation",
-          "share": 0.00315,
+          "share": 0.00307,
           "stat": {
             "cycles_with": 7,
-            "mean_ms": 209.3,
+            "mean_ms": 199.1,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14668,13 +14668,13 @@
           "group": "pickup",
           "key": "section_tracking",
           "label": "Section Tracking",
-          "share": 0.003,
+          "share": 0.00298,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 199.3,
+            "cycles_with": 184,
+            "mean_ms": 193.1,
             "median_ms": 75.0,
-            "p10_ms": 50.0,
-            "p25_ms": 58.0,
+            "p10_ms": 49.0,
+            "p25_ms": 57.0,
             "p75_ms": 91.0,
             "p90_ms": 109.0
           }
@@ -14684,10 +14684,10 @@
           "group": "transit",
           "key": "to_staging_web",
           "label": "To staging (web)",
-          "share": 0.00059,
+          "share": 0.00057,
           "stat": {
             "cycles_with": 2,
-            "mean_ms": 39.0,
+            "mean_ms": 37.1,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14700,10 +14700,10 @@
           "group": "transit",
           "key": "to_staging_sectioning",
           "label": "To staging (sectioning)",
-          "share": 0.00045,
+          "share": 0.00043,
           "stat": {
             "cycles_with": 1,
-            "mean_ms": 29.6,
+            "mean_ms": 28.1,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14716,15 +14716,15 @@
           "group": "dropoff",
           "key": "dropoff_other",
           "label": "Dropoff (between stages)",
-          "share": 0.00036,
+          "share": 0.00037,
           "stat": {
-            "cycles_with": 174,
-            "mean_ms": 23.8,
+            "cycles_with": 183,
+            "mean_ms": 23.7,
             "median_ms": 23.0,
             "p10_ms": 18.0,
             "p25_ms": 20.0,
-            "p75_ms": 27.0,
-            "p90_ms": 38.0
+            "p75_ms": 26.0,
+            "p90_ms": 36.0
           }
         },
         {
@@ -14746,18 +14746,18 @@
       ],
       "other_outcomes": 5,
       "sectioning_slack": {
-        "median_ms": 5325.0,
+        "median_ms": 5337.0,
         "p10_ms": 1665.0,
-        "p90_ms": 6743.0
+        "p90_ms": 6739.0
       },
       "total": {
-        "cycles_with": 175,
-        "mean_ms": 66463.8,
+        "cycles_with": 184,
+        "mean_ms": 64824.9,
         "median_ms": 31119.0,
-        "p10_ms": 28590.0,
-        "p25_ms": 29146.0,
+        "p10_ms": 28614.0,
+        "p25_ms": 29079.0,
         "p75_ms": 35853.0,
-        "p90_ms": 51005.0
+        "p90_ms": 49338.0
       },
       "waits": [
         {
@@ -14765,10 +14765,10 @@
           "group": "in_between",
           "key": "parked_for_sectioning",
           "label": "Parked: waiting for sectioning",
-          "share": 0.13237,
+          "share": 0.13057,
           "stat": {
-            "cycles_with": 29,
-            "mean_ms": 8797.5,
+            "cycles_with": 31,
+            "mean_ms": 8464.1,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14781,10 +14781,10 @@
           "group": "in_between",
           "key": "recovery",
           "label": "Recovery",
-          "share": 0.10689,
+          "share": 0.10423,
           "stat": {
             "cycles_with": 2,
-            "mean_ms": 7104.2,
+            "mean_ms": 6756.7,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14797,10 +14797,10 @@
           "group": "in_between",
           "key": "paused",
           "label": "Paused",
-          "share": 0.02255,
+          "share": 0.02199,
           "stat": {
             "cycles_with": 1,
-            "mean_ms": 1498.7,
+            "mean_ms": 1425.4,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14813,10 +14813,10 @@
           "group": "in_between",
           "key": "paused",
           "label": "Paused",
-          "share": 0.00865,
+          "share": 0.00844,
           "stat": {
             "cycles_with": 1,
-            "mean_ms": 575.0,
+            "mean_ms": 546.9,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14829,10 +14829,10 @@
           "group": "in_between",
           "key": "paused",
           "label": "Paused",
-          "share": 0.00836,
+          "share": 0.00815,
           "stat": {
             "cycles_with": 2,
-            "mean_ms": 555.6,
+            "mean_ms": 528.4,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14845,15 +14845,15 @@
           "group": "in_between",
           "key": "stage_stop_handoff",
           "label": "Stage-stop handoff",
-          "share": 0.0042,
+          "share": 0.0043,
           "stat": {
-            "cycles_with": 175,
-            "mean_ms": 279.1,
+            "cycles_with": 184,
+            "mean_ms": 278.5,
             "median_ms": 277.0,
             "p10_ms": 241.0,
             "p25_ms": 258.0,
             "p75_ms": 297.0,
-            "p90_ms": 321.0
+            "p90_ms": 320.0
           }
         },
         {
@@ -14861,10 +14861,10 @@
           "group": "in_between",
           "key": "wiper_sweep",
           "label": "Wiper sweep",
-          "share": 0.00359,
+          "share": 0.0035,
           "stat": {
             "cycles_with": 7,
-            "mean_ms": 238.6,
+            "mean_ms": 227.0,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14877,10 +14877,10 @@
           "group": "in_between",
           "key": "startup_web_preflight",
           "label": "Startup web preflight",
-          "share": 0.00258,
+          "share": 0.00252,
           "stat": {
             "cycles_with": 5,
-            "mean_ms": 171.5,
+            "mean_ms": 163.1,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14893,10 +14893,10 @@
           "group": "in_between",
           "key": "water_level_before_cutting",
           "label": "Water level before cutting",
-          "share": 0.00044,
+          "share": 0.00043,
           "stat": {
             "cycles_with": 6,
-            "mean_ms": 29.4,
+            "mean_ms": 28.0,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14909,10 +14909,10 @@
           "group": "in_between",
           "key": "search_settle_hold",
           "label": "Search to Tracking settle hold",
-          "share": 0.00038,
+          "share": 0.00039,
           "stat": {
-            "cycles_with": 122,
-            "mean_ms": 25.1,
+            "cycles_with": 129,
+            "mean_ms": 25.2,
             "median_ms": 26.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14921,30 +14921,14 @@
           }
         },
         {
-          "bucket": "pickup",
-          "group": "in_between",
-          "key": "phase_start_queued",
-          "label": "Phase start (queued)",
-          "share": 0.00017,
-          "stat": {
-            "cycles_with": 54,
-            "mean_ms": 11.1,
-            "median_ms": 0.0,
-            "p10_ms": 0.0,
-            "p25_ms": 0.0,
-            "p75_ms": 21.0,
-            "p90_ms": 43.0
-          }
-        },
-        {
           "bucket": "dropoff",
           "group": "in_between",
           "key": "web_alignment",
           "label": "Waiting for web alignment",
-          "share": 0.00014,
+          "share": 0.00032,
           "stat": {
-            "cycles_with": 2,
-            "mean_ms": 9.5,
+            "cycles_with": 3,
+            "mean_ms": 21.0,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14955,12 +14939,28 @@
         {
           "bucket": "pickup",
           "group": "in_between",
+          "key": "phase_start_queued",
+          "label": "Phase start (queued)",
+          "share": 0.00017,
+          "stat": {
+            "cycles_with": 57,
+            "mean_ms": 11.3,
+            "median_ms": 0.0,
+            "p10_ms": 0.0,
+            "p25_ms": 0.0,
+            "p75_ms": 21.0,
+            "p90_ms": 44.0
+          }
+        },
+        {
+          "bucket": "pickup",
+          "group": "in_between",
           "key": "camera_exposure",
           "label": "Camera A exposure",
-          "share": 0.0001,
+          "share": 9e-05,
           "stat": {
             "cycles_with": 2,
-            "mean_ms": 6.3,
+            "mean_ms": 6.0,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14976,7 +14976,7 @@
           "share": 7e-05,
           "stat": {
             "cycles_with": 6,
-            "mean_ms": 4.8,
+            "mean_ms": 4.5,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -14992,7 +14992,7 @@
           "share": 3e-05,
           "stat": {
             "cycles_with": 2,
-            "mean_ms": 2.1,
+            "mean_ms": 2.0,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -15008,7 +15008,7 @@
           "share": 2e-05,
           "stat": {
             "cycles_with": 2,
-            "mean_ms": 1.4,
+            "mean_ms": 1.3,
             "median_ms": 0.0,
             "p10_ms": 0.0,
             "p25_ms": 0.0,
@@ -15024,6 +15024,6 @@
       }
     }
   ],
-  "generated_at": "2026-12-02T19:33:52Z",
+  "generated_at": "2026-12-02T19:38:52Z",
   "schema_version": 1
 }
