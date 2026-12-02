@@ -1393,15 +1393,15 @@
           },
           {
             "date_eastern": "2026-12-02",
-            "max_sec": 55.0,
-            "mean_sec": 9.3,
+            "max_sec": 241.0,
+            "mean_sec": 11.6,
             "median_sec": 6.0,
             "min_sec": 5.0,
-            "n": 103,
+            "n": 104,
             "p10_sec": 5.0,
             "p25_sec": 6.0,
             "p75_sec": 9.0,
-            "p90_sec": 17.0
+            "p90_sec": 18.0
           }
         ],
         "definition": "Latest section/dropoff completion to pickup completion, or latest section search when no section completion exists",
@@ -1409,21 +1409,21 @@
         "label": "Pickup",
         "latest": {
           "date_eastern": "2026-12-02",
-          "max_sec": 55.0,
-          "mean_sec": 9.3,
+          "max_sec": 241.0,
+          "mean_sec": 11.6,
           "median_sec": 6.0,
           "min_sec": 5.0,
-          "n": 103,
+          "n": 104,
           "p10_sec": 5.0,
           "p25_sec": 6.0,
           "p75_sec": 9.0,
-          "p90_sec": 17.0
+          "p90_sec": 18.0
         },
         "latest_pair": {
           "date_eastern": "2026-12-02",
-          "seconds": 8.0,
-          "start_eastern": "2026-12-02 13:04:51",
-          "target_eastern": "2026-12-02 13:04:59"
+          "seconds": 241.0,
+          "start_eastern": "2026-12-02 13:05:22",
+          "target_eastern": "2026-12-02 13:09:23"
         }
       },
       {
@@ -2071,10 +2071,10 @@
             "mean_sec": 24.6,
             "median_sec": 25.0,
             "min_sec": 22.0,
-            "n": 102,
+            "n": 103,
             "p10_sec": 23.0,
             "p25_sec": 24.0,
-            "p75_sec": 26.0,
+            "p75_sec": 25.0,
             "p90_sec": 26.0
           }
         ],
@@ -2087,17 +2087,17 @@
           "mean_sec": 24.6,
           "median_sec": 25.0,
           "min_sec": 22.0,
-          "n": 102,
+          "n": 103,
           "p10_sec": 23.0,
           "p25_sec": 24.0,
-          "p75_sec": 26.0,
+          "p75_sec": 25.0,
           "p90_sec": 26.0
         },
         "latest_pair": {
           "date_eastern": "2026-12-02",
-          "seconds": 23.0,
-          "start_eastern": "2026-12-02 13:04:59",
-          "target_eastern": "2026-12-02 13:05:22"
+          "seconds": 22.0,
+          "start_eastern": "2026-12-02 13:09:23",
+          "target_eastern": "2026-12-02 13:09:45"
         }
       },
       {
@@ -2717,15 +2717,15 @@
           },
           {
             "date_eastern": "2026-12-02",
-            "max_sec": 80.0,
-            "mean_sec": 33.6,
+            "max_sec": 263.0,
+            "mean_sec": 35.9,
             "median_sec": 31.0,
             "min_sec": 28.0,
-            "n": 95,
+            "n": 96,
             "p10_sec": 29.0,
             "p25_sec": 30.0,
             "p75_sec": 33.0,
-            "p90_sec": 43.0
+            "p90_sec": 46.0
           }
         ],
         "definition": "Full-auto completion to next full-auto completion",
@@ -2733,34 +2733,25 @@
         "label": "Full Auto",
         "latest": {
           "date_eastern": "2026-12-02",
-          "max_sec": 80.0,
-          "mean_sec": 33.6,
+          "max_sec": 263.0,
+          "mean_sec": 35.9,
           "median_sec": 31.0,
           "min_sec": 28.0,
-          "n": 95,
+          "n": 96,
           "p10_sec": 29.0,
           "p25_sec": 30.0,
           "p75_sec": 33.0,
-          "p90_sec": 43.0
+          "p90_sec": 46.0
         },
         "latest_pair": {
           "date_eastern": "2026-12-02",
-          "seconds": 31.0,
-          "start_eastern": "2026-12-02 13:04:51",
-          "target_eastern": "2026-12-02 13:05:22"
+          "seconds": 263.0,
+          "start_eastern": "2026-12-02 13:05:22",
+          "target_eastern": "2026-12-02 13:09:45"
         }
       }
     ],
     "recent_cycles": [
-      {
-        "completed_eastern": "2026-12-02 12:32:22",
-        "daily_full_auto_cycle": 77,
-        "date_eastern": "2026-12-02",
-        "dropoff_sec": 23.0,
-        "full_auto_sec": 46.0,
-        "pickup_sec": 11.0,
-        "sectioning_sec": 14.0
-      },
       {
         "completed_eastern": "2026-12-02 12:32:52",
         "daily_full_auto_cycle": 78,
@@ -2976,6 +2967,15 @@
         "full_auto_sec": 31.0,
         "pickup_sec": 8.0,
         "sectioning_sec": 13.0
+      },
+      {
+        "completed_eastern": "2026-12-02 13:09:45",
+        "daily_full_auto_cycle": 103,
+        "date_eastern": "2026-12-02",
+        "dropoff_sec": 22.0,
+        "full_auto_sec": 263.0,
+        "pickup_sec": 241.0,
+        "sectioning_sec": null
       }
     ]
   },
@@ -4122,25 +4122,25 @@
     },
     {
       "build_sha": "e35a0617",
-      "consecutive_full_auto_active_sec": 574.0,
-      "consecutive_full_auto_cycles": 13,
-      "consecutive_full_auto_wall_sec": 574.0,
-      "current_dropoff": 102,
-      "current_pickup": 103,
+      "consecutive_full_auto_active_sec": 800.8,
+      "consecutive_full_auto_cycles": 14,
+      "consecutive_full_auto_wall_sec": 800.8,
+      "current_dropoff": 103,
+      "current_pickup": 104,
       "current_section": 103,
-      "daily_dropoff": 102,
-      "daily_full_auto_cycles": 102,
+      "daily_dropoff": 103,
+      "daily_full_auto_cycles": 103,
       "daily_max_consecutive_full_auto_cycles": 37,
-      "daily_pickup": 103,
+      "daily_pickup": 104,
       "daily_section": 103,
       "date_eastern": "2026-12-02",
-      "full_auto_session_active_sec": 574.0,
-      "full_auto_session_wall_sec": 574.0,
-      "last_updated_eastern": "2026-12-02 13:05:59",
-      "last_updated_utc": "2026-12-02 18:05:59"
+      "full_auto_session_active_sec": 800.8,
+      "full_auto_session_wall_sec": 800.8,
+      "last_updated_eastern": "2026-12-02 13:09:45",
+      "last_updated_utc": "2026-12-02 18:09:45"
     }
   ],
-  "generated_at_utc": "2026-12-02T18:06:25Z",
+  "generated_at_utc": "2026-12-02T18:11:25Z",
   "history_schema_version": 1,
   "ok": true,
   "public_url": "https://lasso-pni.github.io/loopy-monitor",
@@ -4296,18 +4296,18 @@
   ],
   "summary": {
     "best_daily_max_consecutive_full_auto_cycles": 1405,
-    "consecutive_full_auto_active_sec": 574.0,
-    "consecutive_full_auto_cycles": 13,
-    "consecutive_full_auto_wall_sec": 574.0,
-    "current_dropoff": 102,
-    "current_pickup": 103,
+    "consecutive_full_auto_active_sec": 800.8,
+    "consecutive_full_auto_cycles": 14,
+    "consecutive_full_auto_wall_sec": 800.8,
+    "current_dropoff": 103,
+    "current_pickup": 104,
     "current_section": 103,
-    "daily_dropoff": 15347,
-    "daily_full_auto_cycles": 15219,
-    "daily_pickup": 15704,
+    "daily_dropoff": 15348,
+    "daily_full_auto_cycles": 15220,
+    "daily_pickup": 15705,
     "daily_section": 16118,
     "days": 61,
-    "full_auto_session_active_sec": 574.0,
-    "full_auto_session_wall_sec": 574.0
+    "full_auto_session_active_sec": 800.8,
+    "full_auto_session_wall_sec": 800.8
   }
 }
