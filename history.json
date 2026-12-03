@@ -1,7 +1,7 @@
 {
   "build_metadata": {
     "latest_source_build_sha": "e35a0617",
-    "site_repo_sha": "4442670e76ec8bfb5da8fed6b35873a615911274",
+    "site_repo_sha": "d2f87634755aa6f8cda498737b972a834cbea0a0",
     "source_build_shas": [
       "750e282e",
       "88e62b4b",
@@ -4122,25 +4122,34 @@
     },
     {
       "build_sha": "e35a0617",
-      "consecutive_full_auto_active_sec": 6769.0,
-      "consecutive_full_auto_cycles": 152,
-      "consecutive_full_auto_wall_sec": 7014.1,
+      "consecutive_full_auto_active_sec": 21065.9,
+      "consecutive_full_auto_cycles": 503,
+      "consecutive_full_auto_wall_sec": 21600.5,
       "current_dropoff": 503,
       "current_pickup": 512,
       "current_section": 509,
       "daily_dropoff": 730,
       "daily_full_auto_cycles": 730,
-      "daily_max_consecutive_full_auto_cycles": 351,
+      "daily_max_consecutive_full_auto_cycles": 503,
       "daily_pickup": 766,
       "daily_section": 769,
       "date_eastern": "2026-12-02",
-      "full_auto_session_active_sec": 6769.0,
-      "full_auto_session_wall_sec": 7014.1,
+      "full_auto_session_active_sec": 21065.9,
+      "full_auto_session_wall_sec": 21600.5,
       "last_updated_eastern": "2026-12-02 23:14:27",
-      "last_updated_utc": "2026-12-03 04:14:27"
+      "last_updated_utc": "2026-12-03 04:14:27",
+      "session_join_fields": [
+        "consecutive_full_auto_cycles",
+        "full_auto_session_wall_sec",
+        "full_auto_session_active_sec",
+        "consecutive_full_auto_wall_sec",
+        "consecutive_full_auto_active_sec",
+        "daily_max_consecutive_full_auto_cycles"
+      ],
+      "session_join_note": "2 Dec: 1 run. The operator restart at 21:17 counts as part of the run: a software bug did not let the run resume."
     }
   ],
-  "generated_at_utc": "2026-12-03T17:09:06Z",
+  "generated_at_utc": "2026-12-03T20:47:12Z",
   "history_schema_version": 1,
   "ok": true,
   "public_url": "https://lasso-pni.github.io/loopy-monitor",
@@ -4322,9 +4331,9 @@
   ],
   "summary": {
     "best_daily_max_consecutive_full_auto_cycles": 1405,
-    "consecutive_full_auto_active_sec": 6769.0,
-    "consecutive_full_auto_cycles": 152,
-    "consecutive_full_auto_wall_sec": 7014.1,
+    "consecutive_full_auto_active_sec": 21065.9,
+    "consecutive_full_auto_cycles": 503,
+    "consecutive_full_auto_wall_sec": 21600.5,
     "current_dropoff": 503,
     "current_pickup": 512,
     "current_section": 509,
@@ -4333,7 +4342,14 @@
     "daily_pickup": 16367,
     "daily_section": 16784,
     "days": 61,
-    "full_auto_session_active_sec": 6769.0,
-    "full_auto_session_wall_sec": 7014.1
+    "full_auto_session_active_sec": 21065.9,
+    "full_auto_session_wall_sec": 21600.5,
+    "session_join_notes": {
+      "consecutive_full_auto_active_sec": "2 Dec: 1 run. The operator restart at 21:17 counts as part of the run: a software bug did not let the run resume.",
+      "consecutive_full_auto_cycles": "2 Dec: 1 run. The operator restart at 21:17 counts as part of the run: a software bug did not let the run resume.",
+      "consecutive_full_auto_wall_sec": "2 Dec: 1 run. The operator restart at 21:17 counts as part of the run: a software bug did not let the run resume.",
+      "full_auto_session_active_sec": "2 Dec: 1 run. The operator restart at 21:17 counts as part of the run: a software bug did not let the run resume.",
+      "full_auto_session_wall_sec": "2 Dec: 1 run. The operator restart at 21:17 counts as part of the run: a software bug did not let the run resume."
+    }
   }
 }

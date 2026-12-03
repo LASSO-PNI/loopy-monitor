@@ -495,6 +495,8 @@
       <section class="panel">
         <h2>Daily Throughput</h2>
         <div id="cycle-chart" class="muted">Loading</div>
+        <p id="session-join-notes" class="method-note" hidden></p>
+        <p id="session-join-warnings" class="method-note" hidden></p>
       </section>
 
       <section class="panel" id="run-reviews-panel" hidden>
@@ -851,18 +853,26 @@
       function displayDays(days) {
         return days.filter(dayHasActivity);
       }
-      function card(label, value) {
-        return '<article class="card"><span>' + esc(label) + '</span><strong>' + esc(value) + '</strong></article>';
+      function joinMarker(day, field) {
+        return (day.session_join_fields || []).indexOf(field) >= 0 ?
+          '<sup class="counter-note-marker" title="' + esc(day.session_join_note) + '">†</sup>' : "";
+      }
+      function joinedValue(day, field, value) {
+        return esc(value) + joinMarker(day, field);
+      }
+      function card(label, value, note) {
+        return '<article class="card"><span>' + esc(label) + '</span><strong>' + esc(value) +
+          (note ? '<sup class="counter-note-marker" title="' + esc(note) + '">†</sup>' : "") + '</strong></article>';
       }
       function row(day) {
         return '<tr><td>' + esc(day.date_eastern) + '</td><td>' + esc(day.last_updated_eastern || day.last_updated_utc) +
           '</td><td>' + esc(day.daily_full_auto_cycles) + '</td><td>' + esc(day.daily_section) +
           '</td><td>' + esc(day.daily_pickup) + '</td><td>' + esc(day.daily_dropoff) +
-          '</td><td>' + esc(day.daily_max_consecutive_full_auto_cycles) + '</td><td>' +
-          esc(durationText(day.full_auto_session_wall_sec)) + '</td><td>' +
-          esc(durationText(day.full_auto_session_active_sec)) + '</td><td>' +
-          esc(durationText(day.consecutive_full_auto_wall_sec)) + '</td><td>' +
-          esc(durationText(day.consecutive_full_auto_active_sec)) + '</td><td>' +
+          '</td><td>' + joinedValue(day, "daily_max_consecutive_full_auto_cycles", day.daily_max_consecutive_full_auto_cycles) + '</td><td>' +
+          joinedValue(day, "full_auto_session_wall_sec", durationText(day.full_auto_session_wall_sec)) + '</td><td>' +
+          joinedValue(day, "full_auto_session_active_sec", durationText(day.full_auto_session_active_sec)) + '</td><td>' +
+          joinedValue(day, "consecutive_full_auto_wall_sec", durationText(day.consecutive_full_auto_wall_sec)) + '</td><td>' +
+          joinedValue(day, "consecutive_full_auto_active_sec", durationText(day.consecutive_full_auto_active_sec)) + '</td><td>' +
           esc(day.build_sha) + '</td></tr>';
       }
       function cycleChart(days) {
@@ -900,6 +910,7 @@
             if (value > 0) height = Math.max(3, height);
             var noteMarker = sourceIndex === 0 && metric.cls === "consecutive" && value === 0 ?
               '<sup class="counter-note-marker">*</sup>' : "";
+            noteMarker += joinMarker(day, metric.field);
             return '<div class="throughput-bar ' + esc(metric.cls) + '" title="' +
               esc(metric.label + ": " + value) + '" style="--bar-height:' +
               esc(height) + '%"><strong>' + esc(value) + noteMarker + '</strong></div>';
@@ -2141,6 +2152,7 @@
         var sourceDays = Array.isArray(payload.days) ? payload.days : [];
         var days = displayDays(sourceDays);
         var summary = payload.summary || {};
+        var joinNotes = summary.session_join_notes || {};
         var timing = payload.cycle_timing || {};
         document.getElementById("generated").textContent =
           "Generated " + formatEasternTimestamp(payload.generated_at_utc);
@@ -2150,14 +2162,21 @@
           card("Sections", num(summary.daily_section)) +
           card("Pickups", num(summary.daily_pickup)) +
           card("Dropoffs", num(summary.daily_dropoff)) +
-          card("Max Streak", num(summary.best_daily_max_consecutive_full_auto_cycles)) +
-          card("Session Wall", durationShortText(summary.full_auto_session_wall_sec)) +
-          card("Session Active", durationShortText(summary.full_auto_session_active_sec)) +
-          card("Streak Wall", durationShortText(summary.consecutive_full_auto_wall_sec)) +
-          card("Streak Active", durationShortText(summary.consecutive_full_auto_active_sec));
+          card("Max Streak", num(summary.best_daily_max_consecutive_full_auto_cycles), joinNotes.best_daily_max_consecutive_full_auto_cycles) +
+          card("Session Wall", durationShortText(summary.full_auto_session_wall_sec), joinNotes.full_auto_session_wall_sec) +
+          card("Session Active", durationShortText(summary.full_auto_session_active_sec), joinNotes.full_auto_session_active_sec) +
+          card("Streak Wall", durationShortText(summary.consecutive_full_auto_wall_sec), joinNotes.consecutive_full_auto_wall_sec) +
+          card("Streak Active", durationShortText(summary.consecutive_full_auto_active_sec), joinNotes.consecutive_full_auto_active_sec);
         document.getElementById("day-rows").innerHTML = days.length ? days.map(row).join("") :
           '<tr><td colspan="12" class="muted">No counter history available</td></tr>';
         document.getElementById("cycle-chart").innerHTML = cycleChart(days);
+        var notes = [...new Set(days.map(function(day) { return day.session_join_note; }).filter(Boolean))];
+        var noteNode = document.getElementById("session-join-notes");
+        noteNode.textContent = notes.length ? "† " + notes.join(" ") : "";
+        noteNode.hidden = !notes.length;
+        var warningNode = document.getElementById("session-join-warnings");
+        warningNode.textContent = (payload.warnings || []).map(function(warning) { return warning.reason; }).join(" ");
+        warningNode.hidden = !warningNode.textContent;
         var runReviews = payload.run_reviews || [];
         document.getElementById("run-reviews-panel").hidden = !runReviews.length;
         document.getElementById("run-review-rows").innerHTML = runReviews.map(function(run) {
